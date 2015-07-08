@@ -1,4 +1,9 @@
-A list of handy resources:
+Must have tools (all 100% free & created for the majority, not the minority)
+ - [NodeJS](https://nodejs.org/)
+ - [firefox developer](https://www.mozilla.org/en-US/firefox/developer/)
+ - [Meteor](https://www.meteor.com/)
+
+A list of handy tuts & resources:
 
  - http://www.codecademy.com/learn
  - http://mhyfritz.com/blog/2014/08/16/reactive-d3-meteor/
