@@ -6,6 +6,7 @@ Must have tools (all 100% free & created for the majority, not the minority)
 
 A list of handy tuts & resources:
 
+ - [html/css/js simple calculator](https://www.youtube.com/watch?v=Tab7V2X1RZ0)
  - http://www.codecademy.com/learn
  - http://mhyfritz.com/blog/2014/08/16/reactive-d3-meteor/
 
