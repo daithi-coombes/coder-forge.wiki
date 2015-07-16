@@ -3,13 +3,13 @@ An unconventional format will be used to introduce the student to the `architect
 Also within the above methodology is the promotion and the acceptance of the space needed for the student to continue learning in their own time. Should a student want to learn about `pointers` and `dataType` declaration then they will naturally research it as an instant reaction to thier initial interest. This means that there will be no exam or accreditation, certs or gold stars. The idea is for the `coder forge` to act as a `club` where coding can forge trade by allowing education to be its primary capital. Therefore it is expected that some, probably the majority, of members will not attend regularly. 
 
 So although not technically correct and with the above methodology in mind, I will start by declaring that there exists only 3 things in coding:
- - `dataType`
+ - `symbols`
  - `keyword`
  - `class`
 
-### dataType
+### symbol
 
-A `dataType`is a thing, its a type of data. For example, this data can be a `variable`, an `object` or a `function`.
+A `symbol`is a thing, its a type of data. For example, this data can be a `variable`, an `object` or a `function`.
 
 ##### variable
 
@@ -29,8 +29,8 @@ This is a function with internal functions. These internal functions are known a
 
 ### keywords
 
-These are reserved words and characters. I'm lumping `operators` into this to group to include +, -, /, * operators as keywords. A good example would be the keyword `if`, you can't call a variable `if` as this is reserved for doing conditionals. There are a set number of keywords in `JavaScript`.
+These are reserved words and characters. I'm lumping `operators` into this to group to include +, -, /, * operators as keywords. A good example would be the keyword `if`, you can't call a symbol `if` as this is reserved for doing conditionals. There are a set number of keywords in `JavaScript`.
 
 ### class
 
-This is an interesting concept to have separated from `variables` and `objects`'s. A class is the code that makes up an object. It where you have typed and declared the code that makes up an object. Generally each object will gets its own file, a `class file`. An `object` gets created, or `constructed`, when a class is stored in as a variable. Type out a function with internal functions and its a class, then stick this class in a variable and you have an `object`.
+This is an interesting concept to have separated from `variables` and `objects`'s. A class is the code that makes up an object. It where you have typed and declared the code that makes up an object. Generally each object will gets its own file, a `class file`. An `object` gets created, or `constructed`, when a class is stored in `symbol`. Type out a function with internal functions and its a class, then stick this class in a `symbol` and you have an `object`.
