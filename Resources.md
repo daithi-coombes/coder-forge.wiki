@@ -1,3 +1,6 @@
+What is `devOps`?
+ - [Red Hat expert defines DevOps](http://searchsoftwarequality.techtarget.com/video/Red-Hat-expert-defines-DevOps?utm_medium=EM&asrc=EM_NLN_45352295&utm_campaign=20150717_Red%20Hat%20expert%20defines%20DevOps_msargent&utm_source=NLN&track=NL-1806&ad=901821&src=901821)
+
 Must have tools (all 100% free & created for the majority, not the minority)
  - [NodeJS](https://nodejs.org/)
  - [firefox developer](https://www.mozilla.org/en-US/firefox/developer/)
