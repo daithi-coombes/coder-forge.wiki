@@ -11,6 +11,7 @@ Must have tools (all 100% free & created for the majority, not the minority)
  - [docker](https://www.docker.com/)
 
 A list of handy tutorials:
+ - [Desinging For The Web - free book](http://www.designingfortheweb.co.uk/)
  - [learn to code - full guide](http://lifehacker.com/5744113/learn-to-code-the-full-beginners-guide)
  - [3 dataTypes](https://github.com/daithi-coombes/coder-forge/blob/fffacb76c73150849602652716b790dd945237d0/intro/app.js)
  - [html/css/js simple calculator video](https://www.youtube.com/watch?v=Tab7V2X1RZ0)
