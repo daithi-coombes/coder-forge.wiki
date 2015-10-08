@@ -17,6 +17,7 @@ A list of handy tutorials:
  - [html/css/js simple calculator video](https://www.youtube.com/watch?v=Tab7V2X1RZ0)
  - [codeAcademy.com](http://www.codecademy.com/learn)
  - [nodeJS ModulePatterns](http://darrenderidder.github.io/talks/ModulePatterns/#/)
+ - [tools for unit testing and quality assurance in node js](http://www.clock.co.uk/blog/tools-for-unit-testing-and-quality-assurance-in-node-js)
  - [reactive d3 meteor](http://mhyfritz.com/blog/2014/08/16/reactive-d3-meteor/)
  - [meteor create a package](http://themeteorchef.com/recipes/writing-a-package/)
  - [Interactive Data Visualization using D3.js, DC.js, NodeJs, MongoDB](https://anmolkoul.wordpress.com/2015/06/05/interactive-data-visualization-using-d3-js-dc-js-nodejs-and-mongodb/)
